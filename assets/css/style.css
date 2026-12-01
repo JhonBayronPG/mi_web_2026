@@ -1,4 +1,3 @@
-
 :root {
     --fondo-principal: #231911;
     --fondo-raya: #2b1f15;
@@ -167,7 +166,6 @@ body {
 .oculto {
     display: none;
 }
-
 
 .grid-tres-columnas {
     display: grid;
@@ -339,9 +337,6 @@ body {
     margin-top: 8px;
 }
 
-/* =========================================
-   10. DISEÑO RESPONSIVO (@media Queries para móviles)
-   ========================================= */
 @media (max-width: 600px) {
     .header {
         margin: 10px;
