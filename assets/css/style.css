@@ -1,3 +1,4 @@
+
 :root {
     --fondo-principal: #231911;
     --fondo-raya: #2b1f15;
@@ -9,6 +10,9 @@
     --texto-suave: #dcd7c9;
 }
 
+html {
+    scroll-behavior: smooth;
+}
 
 * {
     box-sizing: border-box;
@@ -65,9 +69,11 @@ body {
     transition: all 0.3s ease;
 }
 
-.nav__enlace:hover {
+.nav__enlace:hover,
+.nav__enlace:focus-visible {
     background-color: var(--dorado-titulo);
     color: var(--fondo-principal);
+    outline: 2px solid var(--texto-blanco);
 }
 
 .main-banner {
@@ -157,6 +163,11 @@ body {
     color: var(--texto-suave);
     margin-bottom: 15px;
 }
+
+.oculto {
+    display: none;
+}
+
 
 .grid-tres-columnas {
     display: grid;
@@ -252,8 +263,10 @@ body {
 
 .btn {
     background-color: var(--dorado-titulo);
+    border: none;
     border-radius: 5px;
     color: var(--fondo-principal);
+    cursor: pointer;
     display: inline-block;
     font-family: Arial, sans-serif;
     font-size: 0.85rem;
@@ -317,4 +330,43 @@ body {
 .footer__columna a:hover {
     color: var(--dorado-claro);
     text-decoration: underline;
+}
+
+.footer__visitas {
+    color: var(--dorado-claro);
+    font-family: Arial, sans-serif;
+    font-size: 0.85rem;
+    margin-top: 8px;
+}
+
+/* =========================================
+   10. DISEÑO RESPONSIVO (@media Queries para móviles)
+   ========================================= */
+@media (max-width: 600px) {
+    .header {
+        margin: 10px;
+        padding: 18px 12px;
+    }
+
+    .header__titulo {
+        font-size: 1.75rem;
+    }
+
+    .nav__lista {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .main-banner {
+        height: 180px;
+    }
+
+    .main-banner__texto h2 {
+        font-size: 1.5rem;
+    }
+
+    .perfil__contenido {
+        flex-direction: column;
+        text-align: center;
+    }
 }
