@@ -4,94 +4,145 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mi Primera Web JBPG</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel="stylesheet" href="./assets/css/style.css">
 </head>
 <body>
 
-    <header>
-        <h1>Mi Primera Web JBPG</h1>
-        <nav>
-            <a href="#blog">Blog</a>
-            <a href="#ia">Inteligencia Artificial</a>
-            <a href="#perfil">Perfil</a>
-            <a href="#proyectos">Proyectos</a>
-        </nav>
+    <header class="header">
+        <div class="header__superior">
+            <h1 class="header__titulo">Mi Primera Web JBPG</h1>
+            <nav class="nav">
+                <ul class="nav__lista">
+                    <li><a href="#blog" class="nav__enlace">Blog</a></li>
+                    <li><a href="#ia" class="nav__enlace">Inteligencia Artificial</a></li>
+                    <li><a href="#perfil" class="nav__enlace">Perfil</a></li>
+                    <li><a href="#proyectos" class="nav__enlace">Eternial Sports</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <div class="main-banner">
+            <img src="./assets/img/eternial-sports.png" alt="Banner Eternial Sports" class="main-banner__img">
+            <div class="main-banner__texto">
+                <h2>Eternial Sports</h2>
+                <p>Mi marca, mi disciplina y mi estilo de vida dentro y fuera de la cancha.</p>
+            </div>
+        </div>
     </header>
 
-    <main>
+    <main class="main">
 
-        <section id="blog">
-            <h2>Mi Blog</h2>
-            <p>Esta sección esta destinada a la creación del blog de noticias de mi sitio web</p>
-
-            <article>
-                <h3>Primer Post</h3>
-                <img class="foto" src="./assets/img/imagen1.jpg" alt="Imagen de mi primer post">
-                <p>Esta es la entrada de mi blog. Aquí compartiré mis pensamientos y experiencias sobre los diversos temas.</p>
-                <a href="#blog">Leer entrada completa</a>
+        <section id="blog" class="seccion">
+            <h2 class="seccion__titulo">Mi Blog</h2>
+            <p class="seccion__descripcion">Un espacio personal donde comparto mi día a día, mis aprendizajes en la UTP, mi pasión por el entrenamiento y cómo equilibro el trabajo con el estudio.</p>
+            
+            <article class="tarjeta-blog">
+                <h3>Primer Post: Equilibrando el trabajo, la UTP y el gimnasio</h3>
+                <p>Comenzar a estudiar Tecnología en Desarrollo de Software mientras trabajo en una bodega de belleza ha sido todo un reto de organización. En esta primera entrada cuento cómo mantengo la disciplina en el gimnasio, saco tiempo para compartir con mis amigos, ver buenas películas y seguir construyendo mi marca personal.</p>
+                <a href="#blog" class="btn btn--secundario">Leer entrada completa</a>
             </article>
         </section>
 
-        <section id="ia">
-            <h2>Inteligencia Artificial: 3 temas</h2>
+        <section id="ia" class="seccion">
+            <h2 class="seccion__titulo">Inteligencia Artificial: 3 temas</h2>
+            
+            <div class="grid-tres-columnas">
 
-            <article>
-                <h3>1. ¿Qué es la inteligencia artificial?</h3>
-                <img class="tema-img" src="./assets/img/miweb1.jpg" alt="Imagen del tema 1: qué es la inteligencia artificial">
-                <p>La inteligencia artificial (IA) es la capacidad de un computador para hacer tareas que normalmente requieren inteligencia humana, como entender un texto, reconocer una imagen o tomar una decisión.</p>
-            </article>
+                <article class="tarjeta">
+                    <img src="./assets/img/miweb1.jpg" alt="¿Qué es la inteligencia artificial?" class="tarjeta__imagen">
+                    <div class="tarjeta__cuerpo">
+                        <span class="tarjeta__etiqueta">Tema 1</span>
+                        <h3>1. ¿Qué es la inteligencia artificial?</h3>
+                        <p>La inteligencia artificial (IA) es la capacidad de un computador para hacer tareas que normalmente requieren inteligencia humana, como entender un texto, reconocer una imagen o tomar una decisión.</p>
+                    </div>
+                </article>
 
-            <article>
-                <h3>2. ¿Cómo aprende una IA?</h3>
-                <img class="tema-img" src="./assets/img/miweb2.jpeg" alt="Imagen del tema 2: cómo aprende una inteligencia artificial">
-                <p>Una IA no se programa regla por regla. Se le muestran muchos ejemplos (datos) y el modelo aprende los patrones que hay en ellos. Después puede usar lo aprendido para dar un resultado, como clasificar una foto o predecir un valor. A esto se le llama aprendizaje automático.</p>
-            </article>
+                <article class="tarjeta">
+                    <img src="./assets/img/miweb2.jpeg" alt="¿Cómo aprende una IA?" class="tarjeta__imagen">
+                    <div class="tarjeta__cuerpo">
+                        <span class="tarjeta__etiqueta">Tema 2</span>
+                        <h3>2. ¿Cómo aprende una IA?</h3>
+                        <p>Una IA no se programa regla por regla. Se le muestran muchos ejemplos (datos) y el modelo aprende los patrones que hay en ellos. Después puede usar lo aprendido para dar un resultado, como clasificar una foto o predecir un valor. A esto se le llama aprendizaje automático.</p>
+                    </div>
+                </article>
 
-            <article>
-                <h3>3. La IA en la vida diaria</h3>
-                <img class="tema-img" src="./assets/img/miweb3.jpeg" alt="Imagen del tema 3: la inteligencia artificial en la vida diaria">
-                <p>Usamos IA todos los días sin darnos cuenta: los asistentes de chat, las recomendaciones de videos y música, los traductores, el dictado por voz del celular y los mapas que calculan el tráfico.</p>
-            </article>
+                <article class="tarjeta">
+                    <img src="./assets/img/miweb3.jpeg" alt="La IA en la vida diaria" class="tarjeta__imagen">
+                    <div class="tarjeta__cuerpo">
+                        <span class="tarjeta__etiqueta">Tema 3</span>
+                        <h3>3. La IA en la vida diaria</h3>
+                        <p>Usamos IA todos los días sin darnos cuenta: los asistentes de chat, las recomendaciones de videos y música, los traductores, el dictado por voz del celular y los mapas que calculan el tráfico.</p>
+                    </div>
+                </article>
+            </div>
         </section>
 
-        <section id="perfil">
-            <h2>Mi Perfil</h2>
-            <p>Esta sección esta destinada a la creación del perfil de mi sitio web</p>
+        <section id="perfil" class="seccion">
+            <h2 class="seccion__titulo seccion__titulo--barra">Mi Perfil</h2>
+            
+            <div class="perfil__contenido">
+                <img src="./assets/img/imagen1.jpg" alt="Foto de Jhon Bayron Pérez" class="perfil__foto">
+                
+                <div class="perfil__info">
+                    <h3 class="perfil__nombre">Jhon Bayron Pérez</h3>
+                    <p class="perfil__texto">
+                        Tengo 31 años de edad y soy estudiante de Tecnología en Desarrollo de Software en la Universidad Tecnológica de Pereira (UTP). Actualmente trabajo en una bodega de belleza y en mis tiempos libres me gusta ir al gimnasio, ver películas y disfrutar compartiendo con mis amigos.
+                    </p>
+                </div>
+            </div>
         </section>
 
-        <section id="proyectos">
-            <h2>Mis Proyectos</h2>
-            <p>Esta sección esta destinada a la creación de los proyectos de mi sitio web</p>
+        <section id="proyectos" class="seccion">
+            <h2 class="seccion__titulo">Mi Marca: Eternial Sports</h2>
+            <p class="seccion__descripcion">
+                <strong>Eternial Sports</strong> es mi marca personal, nacida de mi pasión por el deporte, la constancia en el gimnasio y las ganas de construir comunidad. Más que un proyecto académico en desarrollo de software, representa mi filosofía de superación diaria, llevando la disciplina del entrenamiento a cada meta personal y profesional.
+            </p>
+
+            <div class="grid-tres-columnas">
+                <article class="tarjeta">
+                    <div class="tarjeta__cuerpo">
+                        <span class="tarjeta__etiqueta">Identidad</span>
+                        <h3>Estilo de vida y constancia</h3>
+                        <p>Inspirada en el esfuerzo diario: entrenar, trabajar y estudiar sin rendirse. Eternial Sports refleja esa mentalidad de mantenerse activo y enfocado en cada objetivo.</p>
+                    </div>
+                </article>
+
+                <article class="tarjeta">
+                    <div class="tarjeta__cuerpo">
+                        <span class="tarjeta__etiqueta">Comunidad</span>
+                        <h3>Deporte y amistad</h3>
+                        <p>Un espacio pensado para conectar con personas que comparten el gusto por la actividad física, los retos deportivos y los buenos momentos entre amigos.</p>
+                    </div>
+                </article>
+
+                <article class="tarjeta">
+                    <div class="tarjeta__cuerpo">
+                        <span class="tarjeta__etiqueta">Visión Digital</span>
+                        <h3>Tecnología aplicada</h3>
+                        <p>El proyecto donde aplico lo que aprendo en Tecnología en Desarrollo de Software en la UTP para darle presencia digital a mi propia marca.</p>
+                    </div>
+                </article>
+            </div>
         </section>
 
     </main>
 
-    <footer>
+    <footer class="footer">
+        <div class="footer__contenedor">
+            <section class="footer__columna">
+                <h3>Páginas de Interés</h3>
+                <ul>
+                    <li><a href="https://chat.openai.com" target="_blank" rel="noopener">ChatGPT</a></li>
+                    <li><a href="https://www.utp.edu.co" target="_blank" rel="noopener">Universidad Tecnológica de Pereira</a></li>
+                </ul>
+            </section>
 
-        <section>
-            <h2>Paginas de Interes</h2>
-            <a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">ChatGPT</a>
-            <a href="https://www.utp.edu.co/" target="_blank" rel="noopener noreferrer">Universidad Tecnológica de Pereira</a>
-        </section>
-
-        <section>
-            <h2>Contactos</h2>
-            <a href="mailto:bayron.perez1@utp.edu.co">bayron.perez1@utp.edu.co</a>
-
-            <div class="redes">
-                <a href="https://www.instagram.com/TU_USUARIO" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
-                    <i class="fa-brands fa-instagram"></i>
-                </a>
-                <a href="https://wa.me/57TUNUMERO" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
-                    <i class="fa-brands fa-whatsapp"></i>
-                </a>
-                <a href="https://www.facebook.com/TU_USUARIO" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
-                    <i class="fa-brands fa-facebook"></i>
-                </a>
-            </div>
-        </section>
-
+            <section class="footer__columna">
+                <h3>Contactos</h3>
+                <p><a href="mailto:bayron.perez1@utp.edu.co">bayron.perez1@utp.edu.co</a></p>
+                <p><a href="https://www.facebook.com" target="_blank" rel="noopener">Facebook</a></p>
+            </section>
+        </div>
     </footer>
 
 </body>
